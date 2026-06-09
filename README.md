@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Jaya Vijay Gopi 👋
 
-<!--
-**Potnuru-Jayavijaygopi/Potnuru-Jayavijaygopi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+**Name:** Jaya Vijay Gopi
 
-Here are some ideas to get you started:
+## My Interests
+- Python Programming
+- Web Development
+- MYSQL
+- Learning New Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Career Goals
+- To become a Software Developer
+- To improve my coding and problem-solving skills
+- To build useful software projects
+
+## Fun Fact
+I enjoy learning new technologies and creating projects from scratch.
